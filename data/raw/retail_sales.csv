@@ -1,0 +1,35 @@
+transaction_id,order_date,product,category,region,quantity,unit_price
+TXN-1001,2026-01-03,Wireless Mouse,Accessories,North,2,24.99
+TXN-1002,2026-01-04,USB-C Hub,Accessories,East,1,39.50
+TXN-1003,2026-01-06,Mechanical Keyboard,Accessories,West,1,89.00
+TXN-1004,2026-01-08,27-inch Monitor,Electronics,South,1,229.99
+TXN-1005,2026-01-10,Laptop Stand,Office,North,3,32.00
+TXN-1006,2026-01-12,Desk Lamp,Office,East,2,28.75
+TXN-1007,2026-01-15,Webcam,Electronics,West,1,74.95
+TXN-1008,2026-01-18,Wireless Mouse,Accessories, South ,4,24.99
+TXN-1009,2026-01-20,Notebook Set,Office,South,5,12.50
+TXN-1010,2026-01-22,USB-C Hub,Accessories,North,2,39.50
+TXN-1011,2026-02-02,27-inch Monitor,Electronics,East,2,229.99
+TXN-1012,2026-02-05,Desk Lamp,Office,West,1,28.75
+TXN-1013,2026-02-08,Webcam,Electronics,North,2,74.95
+TXN-1014,2026-02-11,Mechanical Keyboard,Accessories,South,1,89.00
+TXN-1015,2026-02-14,Laptop Stand,Office,East,2,32.00
+TXN-1016,2026-02-17,Notebook Set,Office,West,3,12.50
+TXN-1017,2026-02-20,Wireless Mouse,Accessories,North,1,24.99
+TXN-1018,2026-02-23,USB-C Hub,Accessories,West,1,39.50
+TXN-1019,2026-02-26,Webcam,Electronics,South,1,74.95
+TXN-1020,2026-03-01,27-inch Monitor,Electronics,West,1,229.99
+TXN-1021,2026-03-04,Desk Lamp,Office,North,3,28.75
+TXN-1022,2026-03-07,Mechanical Keyboard,Accessories,East,2,89.00
+TXN-1023,2026-03-10,Laptop Stand,Office,South,1,32.00
+TXN-1024,2026-03-13,Notebook Set,Office,East,4,12.50
+TXN-1025,2026-03-16,USB-C Hub,Accessories,North,1,39.50
+TXN-1026,2026-03-19,Wireless Mouse,Accessories,West,2,24.99
+TXN-1027,2026-03-22,Webcam,Electronics,East,1,74.95
+TXN-1028,2026-03-25,27-inch Monitor,Electronics,South,1,229.99
+TXN-1029,2026-03-28,Desk Lamp,Office,West,2,28.75
+TXN-1030,2026-03-31,Notebook Set,Office,North,3,12.50
+TXN-1031,2026-03-31,notebook set, office, north,3,12.50
+TXN-1031,2026-03-31,notebook set, office, north,3,12.50
+TXN-1032,not-a-date,Webcam,Electronics,East,1,74.95
+TXN-1033,2026-03-30,Desk Lamp,Office,North,0,28.75
